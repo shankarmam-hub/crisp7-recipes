@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crisp7 Protein Mix Recipes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE warm, homely, confident — a Tamil kitchen recipe card from a millet brand
+   IDEA the back of a Crisp7 pouch unfolded into a little recipe booklet
+   PICTURE the Crisp7 oval logo and the bowl of mix on a teal field with an aqua wave
+   COLOUR AND TYPE cream ground, Crisp7 teal, millet gold, aqua; Merriweather 900 titles, Montserrat body
+   LAYOUT hero band, category filter, recipe cards in a responsive grid, footer with maker details */
+:root{color-scheme:light dark;--bg:light-dark(#F6EEDF,#12201F);--card:light-dark(#FFFFFF,#1B2E2D);--ink:light-dark(#2B2B2B,#EFE7D8);--soft:light-dark(#5A4E3E,#C7BCA8);--teal:light-dark(#1D5F61,#7FD3D0);--tealbg:#1D5F61;--gold:#C99A1F;--goldink:light-dark(#8A6A14,#E2B84A);--aqua:#5BC0C4;--red:light-dark(#B03A2E,#F08A7E);--line:light-dark(#E6DAC4,#2C4443)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:900;line-height:1.1;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--tealbg);color:#fff;position:relative;overflow:hidden;padding-bottom:clamp(60px,8vw,90px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:center;position:relative;z-index:1}
+.logo{display:inline-flex;align-items:center;justify-content:center;width:190px;height:106px;border-radius:50%;background:#174F51;box-shadow:0 0 0 3px var(--tealbg),0 0 0 5px var(--gold)}
+.logo img{height:86px;width:auto}
+.kick{margin:22px 0 6px;font-weight:800;color:#F2C94C;font-size:17px}
+.hero h1{font-size:clamp(32px,5vw,50px)}
+.hero p{max-width:34em;color:#DCEFEE;margin:14px 0 0;font-size:17px}
+.pill{display:inline-block;margin-top:18px;background:var(--gold);color:#173F40;font-weight:800;padding:8px 20px;border-radius:999px;font-size:15px}
+.bowl{width:100%;max-width:420px;justify-self:center;filter:drop-shadow(0 18px 24px rgba(0,0,0,.35))}
+.wave{position:absolute;left:-10%;right:-10%;bottom:-140px;height:200px;border-radius:50%;background:var(--aqua);border-top:6px solid var(--gold)}
+@media(max-width:700px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.bowl{max-width:280px}}
+</style>
+<header class="band hero">
+<div class="wrap">
+<div>
+<span class="logo"><img src="logo.png" alt="Crisp7"></span>
+<div class="kick">Protein-Rich Millet Health Mix</div>
+<h1>11 ways to enjoy your Crisp7 mix</h1>
+<p>4 millets, 4 pulses, nuts and seeds, all sprouted and roasted. Try it as a drink, for breakfast or as a snack. One serving is 45 g, or about 3 heaped tablespoons.</p>
+<span class="pill">No added sugar · No maida · No preservatives</span>
+</div>
+<img class="bowl" src="bowl.webp" alt="Crisp7 millet mix in a wooden bowl">
+</div>
+<div class="wave" aria-hidden="true"></div>
+</header>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{font:700 15px Montserrat,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--teal);color:var(--bg)}
+.tabs button:focus-visible,.card summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.count{color:var(--soft);font-weight:600;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.card{background:var(--card);border-radius:18px;padding:20px 20px 16px;box-shadow:0 4px 14px rgba(0,0,0,.07);border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.card h2{font-size:21px;color:var(--teal)}
+.ta{font-weight:700;color:var(--goldink);font-size:15px;margin-top:4px}
+.meta{white-space:nowrap;font-size:13px;font-weight:700;background:var(--bg);color:var(--soft);padding:4px 10px;border-radius:999px}
+.card h3{font-family:Montserrat,sans-serif;font-size:13px;font-weight:800;color:var(--red);margin:6px 0 2px}
+.card ul,.card ol{margin:0;padding-inline-start:20px;font-size:15px}
+.card li{margin:2px 0}
+.tip{font-size:14px;color:var(--soft);border-top:1px dashed var(--line);padding-top:8px;margin-top:auto}
+</style>
+<main class="band">
+<div class="wrap">
+<div class="bar">
+<div class="tabs" role="group" aria-label="Filter recipes" id="tabs"></div>
+<div class="count" id="count"></div>
+</div>
+<div class="grid" id="grid"></div>
+</div>
+</main>
+
+<style>
+.foot{background:var(--tealbg);color:#DCEFEE;font-size:14px;text-align:center}
+.foot b{color:#fff}
+.foot .note{max-width:46em;margin:10px auto 0;color:#B9DCDB}
+</style>
+<footer class="band foot">
+<div class="wrap">
+<div><b>Crisp7</b> by Jeevis Millet · Srivilliputhur – 626 125, Tamil Nadu</div>
+<div>Customer Care: <b>+91-7010029846</b></div>
+<p class="note">Contains soy, peanuts and almonds. Store in a cool, dry place and close the pack tightly after opening.</p>
+</div>
+</footer>
+
+<script>
+{
+const R=[
+{c:'Drinks',n:'Salted Kanji',t:'உப்பு கஞ்சி',m:'10 min',i:['45 g Crisp7 mix','250 ml water','100 ml buttermilk','Salt to taste','A pinch of cumin, a few curry leaves','2 shallots, chopped (optional)'],s:['Whisk the mix into cold water until there are no lumps.','Cook on low heat for 5–7 minutes, stirring, until thick.','Cool slightly, then stir in buttermilk, salt, cumin, curry leaves and shallots.'],p:'The classic way. Best as a filling breakfast.'},
+{c:'Drinks',n:'Sweet Malt Drink',t:'இனிப்பு மால்ட்',m:'7 min',i:['2 tbsp Crisp7 mix','50 ml water','200 ml milk','1 tsp jaggery or palm sugar (optional)','A pinch of cardamom'],s:['Mix the powder with water to a smooth paste.','Add milk and boil for 4–5 minutes, stirring.','Turn off the heat, then sweeten and serve warm.'],p:'Skip the jaggery for a no-sugar version.'},
+{c:'Drinks',n:'Banana Protein Smoothie',t:'வாழைப்பழ ஸ்மூத்தி',m:'5 min',i:['2 tbsp Crisp7 mix','1 ripe banana','200 ml chilled milk or curd','2 seedless dates'],s:['Blend everything until smooth.','Rest 2 minutes so the mix softens, then blend again and serve.'],p:'The mix is fully roasted, so it can go straight into the blender.'},
+{c:'Drinks',n:'Spiced Buttermilk Shake',t:'மசாலா மோர்',m:'5 min',i:['1 tbsp Crisp7 mix','250 ml buttermilk','Salt, grated ginger, chopped coriander'],s:['Whisk the mix into the buttermilk.','Add salt, ginger and coriander. Serve chilled.'],p:'A cooling summer drink.'},
+{c:'Breakfast',n:'Protein Dosa',t:'புரத தோசை',m:'15 min',i:['1 cup dosa batter','1 cup Crisp7 mix','About ½ cup water','Salt to taste'],s:['Mix batter, Crisp7 and water into a smooth, pourable batter.','Rest for 10 minutes.','Spread thin on a hot tawa, drizzle oil and cook until crisp.'],p:'Serve with coconut or tomato chutney.'},
+{c:'Breakfast',n:'Millet Adai',t:'சிறுதானிய அடை',m:'15 min',i:['1 cup Crisp7 mix','About ¾ cup water','1 onion, chopped','1 green chilli, curry leaves, coriander','Salt to taste'],s:['Mix everything into a thick batter.','Spread thick on a hot tawa and make a hole in the centre.','Cook on medium with oil until golden on both sides.'],p:'Goes well with avial or jaggery.'},
+{c:'Breakfast',n:'Quick Cheela',t:'விரைவு சீலா',m:'12 min',i:['1 cup Crisp7 mix','About ¾ cup water','1 onion and 1 tomato, finely chopped','Coriander, ¼ tsp cumin, salt'],s:['Whisk into a thin batter.','Pour onto a hot tawa and spread with a ladle.','Cook both sides with a little oil.'],p:'Add grated carrot or spinach for more vegetables.'},
+{c:'Breakfast',n:'Millet Puttu',t:'சிறுதானிய புட்டு',m:'15 min',i:['1 cup Crisp7 mix','About ⅓ cup warm salted water','3 tbsp grated coconut'],s:['Sprinkle water over the mix a little at a time, rubbing it into moist crumbs.','Layer it with coconut in a puttu maker or idli plate.','Steam for 8–10 minutes.'],p:'Serve with banana and jaggery, or with kadala curry.'},
+{c:'Snacks',n:'Date Laddu',t:'பேரீச்சை லட்டு',m:'15 min',i:['1 cup Crisp7 mix','10 seedless dates, chopped','2 tbsp ghee','1 tbsp chopped nuts'],s:['Warm the ghee and soften the dates in it for 2 minutes, then mash.','Add the mix and nuts and stir well.','While warm, shape into 8 laddus.'],p:'Sweetened with dates only. A good school-box snack.'},
+{c:'Snacks',n:'Energy Bars',t:'எனர்ஜி பார்',m:'40 min',i:['1 cup Crisp7 mix','½ cup puffed millet or rice','12 dates, made into paste','2 tbsp honey','1 tbsp ghee'],s:['Warm the date paste, honey and ghee together.','Stir in the mix and puffed millet.','Press into a lined tray, chill for 30 minutes and cut into 8 bars.'],p:'Keeps for 5 days in an airtight box in the fridge.'},
+{c:'Snacks',n:'Protein Roti',t:'புரத சப்பாத்தி',m:'25 min',i:['½ cup Crisp7 mix','1½ cups wheat flour','Salt and warm water'],s:['Knead into a soft dough and rest for 15 minutes.','Roll out into rotis.','Cook on a hot tawa until puffed and spotted.'],p:'Adds protein to everyday chapathi.'}
+];
+const cats=['All','Drinks','Breakfast','Snacks'];let cur='All';
+const tabs=document.getElementById('tabs'),grid=document.getElementById('grid'),count=document.getElementById('count');
+const draw=()=>{
+const list=R.filter(r=>cur==='All'||r.c===cur);
+tabs.innerHTML=cats.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cur}">${c}</button>`).join('');
+grid.innerHTML=list.map(r=>`<article class="card"><div class="top"><div><h2>${r.n}</h2><div class="ta" lang="ta">${r.t}</div></div><span class="meta">${r.m}</span></div><h3>You need</h3><ul>${r.i.map(x=>`<li>${x}</li>`).join('')}</ul><h3>Method</h3><ol>${r.s.map(x=>`<li>${x}</li>`).join('')}</ol><div class="tip">${r.p}</div></article>`).join('');
+count.textContent=list.length+(list.length===1?' recipe':' recipes');
+};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;draw();const n=tabs.querySelector(`[data-c="${cur}"]`);if(n)n.focus()});
+draw();
+}
+</script>
+</body>
+</html>
