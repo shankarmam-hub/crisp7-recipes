@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crisp7 Sprouted Ragi Malt</title>
+<meta name="description" content="Crisp7 Sprouted Ragi Malt by Jeevis Millet - batch details, ingredients and nutrition information.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;600&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--brown:#4a2318;--brown2:#6b3624;--sun:#ffc93c;--ink:#1d1410;--bg:#fbf8f4;--line:#e6ddd3;--ok:#2f7a3a;--bad:#b3261e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Archivo,system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:22px;margin-bottom:12px}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+section{padding:26px 0;border-bottom:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--brown);color:#fff;padding:22px 0 96px}
+.brand{font:800 15px Archivo,sans-serif;color:var(--sun);letter-spacing:.02em}
+header h1{font-size:clamp(34px,9vw,50px);margin:8px 0 8px}
+header p{margin:0;color:#f1e4da;max-width:34em}
+</style>
+<header>
+  <div class="wrap">
+    <div class="brand">CRISP7 · by Jeevis Millet</div>
+    <h1>Sprouted Ragi Malt</h1>
+    <p>Sprouted finger millet with milk, roasted gram, oats, nuts, cocoa and banana. No added sugar.</p>
+  </div>
+</header>
+
+<style>
+.ticket{margin-top:-72px;background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(40,15,5,.18);padding:18px 18px 16px;font-family:"JetBrains Mono",ui-monospace,monospace}
+.ticket h2{font:600 13px Inter,sans-serif;color:#7a6a60;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
+.grid div span{display:block;font:600 12px Inter,sans-serif;color:#7a6a60}
+.grid div b{font-size:18px}
+.full{grid-column:1/-1}
+.mrp{border-top:1px dashed var(--line);padding-top:10px}
+.mrp b{font-size:24px}
+.status{margin-top:12px;font:600 14px Inter,sans-serif;padding:8px 12px;border-radius:8px}
+.status.ok{background:#e7f3e8;color:var(--ok)}
+.status.bad{background:#fbe9e7;color:var(--bad)}
+.nobatch{font:15px Inter,sans-serif;color:#5d4d44}
+</style>
+<div class="wrap">
+  <div class="ticket" id="ticket">
+    <h2>Your pack</h2>
+    <div id="pack" class="nobatch">Scan the QR code on your Crisp7 pack to see its batch, manufacture date and best-before date here.</div>
+  </div>
+</div>
+
+<div class="wrap">
+<section>
+  <h2>Ingredients</h2>
+  <p id="ingredients"></p>
+  <p><b>Allergen information:</b> Contains milk and tree nuts (cashew, almond). Contains oats (may contain gluten).</p>
+</section>
+
+<style>
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead th{background:var(--brown);color:#fff;font-weight:600}
+td.sub{padding-left:20px;color:#5d4d44}
+.note{font-size:13px;color:#7a6a60;margin:10px 0 0}
+</style>
+<section>
+  <h2>Nutrition information</h2>
+  <table>
+    <thead><tr><th>Approximate values</th><th>Per 100 g</th><th id="servh">Per 30 g serve</th></tr></thead>
+    <tbody id="nut"></tbody>
+  </table>
+  <p class="note">Serving size 30 g (about 3 tablespoons). Sugar comes naturally from milk and banana.</p>
+</section>
+
+<style>
+ol{padding-left:22px;margin:0}
+ol li{margin-bottom:6px}
+.btn{display:inline-block;margin-top:14px;background:var(--sun);color:var(--ink);font-weight:600;padding:12px 18px;border-radius:10px;text-decoration:none}
+</style>
+<section>
+  <h2>How to prepare</h2>
+  <ol>
+    <li>Mix 3 tablespoons (30 g) of malt with a little cold milk or water into a smooth paste.</li>
+    <li>Add 200 ml of hot milk or water and stir well.</li>
+    <li>Boil for 3 to 5 minutes, stirring all the time so no lumps form.</li>
+    <li>Add jaggery or palm sugar to taste if you like it sweeter. Serve warm.</li>
+  </ol>
+  <p><b>Storage:</b> Store in a cool, dry place. Close the pack tightly after opening and use a dry spoon.</p>
+  <a class="btn" href="./">More Crisp7 recipes</a>
+</section>
+
+<style>
+footer{background:var(--brown);color:#f1e4da;padding:26px 0 34px;font-size:15px}
+footer b{color:#fff}
+footer .rows div{margin:4px 0}
+footer a{color:var(--sun)}
+</style>
+</div>
+<footer>
+  <div class="wrap">
+    <div style="font:800 20px Archivo,sans-serif;color:#fff" id="coname"></div>
+    <div class="rows" id="co"></div>
+  </div>
+</footer>
+
+<script>
+{
+  // ======== EDIT THESE ========
+  const COMPANY = {
+    name: "Jeevis Millet",
+    marketedAs: "Crisp7",
+    address: "",          // e.g. "12, Main Road, Town, District - 600001, Tamil Nadu"
+    fssai: "",            // your 14-digit FSSAI licence / registration number
+    phone: "",            // customer care number
+    email: ""             // customer care email
+  };
+  const PRODUCT_CODE = "SRM";      // batch prefix CR7-SRM-
+  const DEFAULT_SHELF_DAYS = 180;
+
+  // Ingredients in descending order of weight (1000 g batch)
+  const INGREDIENTS = [
+    ["Sprouted ragi (finger millet) flour", 440, true],   // true = show % on page
+    ["Skim milk powder", 200],
+    ["Roasted Bengal gram", 85],
+    ["Oats", 50],
+    ["Banana powder", 50],
+    ["Makhana (fox nut)", 45],
+    ["Cashew", 45],
+    ["Almond", 40],
+    ["Cocoa powder", 38],
+    ["Salt", 4],
+    ["Cardamom", 3]
+  ];
+
+  // Per 100 g. Calculated from standard food tables - replace with your lab report values.
+  const NUTRITION = [
+    ["Energy", 355, "kcal"],
+    ["Protein", 16.2, "g"],
+    ["Carbohydrate", 60.6, "g"],
+    ["Total sugars", 14.5, "g", 1],
+    ["Added sugars", 0, "g", 1],
+    ["Dietary fibre", 9.3, "g", 1],
+    ["Total fat", 6.4, "g"],
+    ["Saturated fat", 1.2, "g", 1],
+    ["Trans fat", 0, "g", 1],
+    ["Sodium", 271, "mg"],
+    ["Calcium", 442, "mg"],
+    ["Iron", 3.9, "mg"]
+  ];
+  const SERVE = 30;
+  // ============================
+
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const total = INGREDIENTS.reduce((a, i) => a + i[1], 0);
+
+  $("ingredients").textContent = INGREDIENTS.map(([n, g, pct]) =>
+    pct ? `${n} (${Math.round(g / total * 100)}%)` : n).join(", ") + ".";
+
+  const fmt = (v, u) => (u === "kcal" || (u === "mg" && v >= 20) ? Math.round(v) : (Math.round(v * 10) / 10).toFixed(1)) + " " + u;
+  $("servh").textContent = `Per ${SERVE} g serve`;
+  $("nut").innerHTML = NUTRITION.map(([n, v, u, sub]) =>
+    `<tr><td class="${sub ? "sub" : ""}">${sub ? "of which " : ""}${esc(sub ? n.toLowerCase() : n)}</td><td>${fmt(v, u)}</td><td>${fmt(v * SERVE / 100, u)}</td></tr>`).join("");
+
+  // Company
+  $("coname").textContent = `Manufactured & marketed by ${COMPANY.name}`;
+  const rows = [
+    ["Brand", COMPANY.marketedAs],
+    ["Address", COMPANY.address],
+    ["FSSAI Lic. No.", COMPANY.fssai],
+    ["Customer care", COMPANY.phone],
+    ["Email", COMPANY.email]
+  ].filter(r => r[1]);
+  $("co").innerHTML = rows.map(([k, v]) => `<div><b>${esc(k)}:</b> ${esc(v)}</div>`).join("");
+
+  // Pack details from the QR link: srm.html?ddmmyy-weight-mrp-shelfdays
+  const q = decodeURIComponent(location.search.slice(1)).split("-");
+  const m = /^(\d\d)(\d\d)(\d\d)$/.exec(q[0] || "");
+  if (m) {
+    const mfd = new Date(2000 + +m[3], +m[2] - 1, +m[1]);
+    const days = parseInt(q[3], 10) || DEFAULT_SHELF_DAYS;
+    const bbd = new Date(mfd); bbd.setDate(bbd.getDate() + days);
+    const d = x => [x.getDate(), x.getMonth() + 1, x.getFullYear() % 100].map(n => String(n).padStart(2, "0")).join("/");
+    const wt = parseInt(q[1], 10);
+    const mrp = parseFloat(q[2]);
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const good = today <= bbd;
+    $("pack").className = "";
+    $("pack").innerHTML = `
+      <div class="grid">
+        <div class="full"><span>Batch no.</span><b>CR7-${esc(PRODUCT_CODE)}-${esc(q[0])}</b></div>
+        <div><span>Manufactured</span><b>${d(mfd)}</b></div>
+        <div><span>Best before</span><b>${d(bbd)}</b></div>
+        <div class="mrp"><span>Net weight</span><b>${wt ? esc(wt) + " g" : "-"}</b></div>
+        <div class="mrp"><span>MRP (incl. all taxes)</span><b>${isNaN(mrp) ? "-" : "₹" + mrp.toFixed(2)}</b></div>
+      </div>
+      <div class="status ${good ? "ok" : "bad"}">${good ? "✓ Within best-before date" : "Past best-before date"}</div>`;
+  }
+}
+</script>
+</body>
+</html>
